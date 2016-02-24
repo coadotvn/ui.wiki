@@ -1,12 +1,10 @@
-# Installing
-
 There are a number of ways to install **gia.ui**. If you're just getting started, we recommend downloading compressed package.
 
 It's also possible to manually install **gia.ui** into your project through `git` repo, `npm`, `bower`.
 
-## Manual Setup
+# Manual Setup
 
-### Basic Template
+## Basic Template
 
 To manually set up the basic template, first download it with `git`:
 ```sh
@@ -18,12 +16,12 @@ $ cd project_name
 $ bower install
 ```
 
-## CSS Download
+# CSS Download
 If you aren't into `Stylus`, we have a starter template with compiled `CSS` and `JavaScript`, as well as a starting `index.html` file for you to hack on. Just unzip and get coding!
 
 <a href="#" class="bt a">Download CSS Version</a>
 
-### HTML Starter Template
+## HTML Starter Template
 ````html
 <!doctype html>
 <html class="no-js" lang="en">
@@ -48,7 +46,7 @@ If you aren't into `Stylus`, we have a starter template with compiled `CSS` and 
 </html>
 ````
 
-## CDN Links
+# CDN Links
 The folks at [cdnjs.com](https://cdnjs.com) host the compressed **gia.ui** `CSS` and `JavaScript` for us. Just drop one of these `<script>` tags into your `HTML` and you're set:
 ````html
 <!-- Compressed CSS -->
@@ -57,7 +55,7 @@ The folks at [cdnjs.com](https://cdnjs.com) host the compressed **gia.ui** `CSS`
 <script src="//cdnjs.com/gia.ui/0.0.1/gia.ui.min.js"></script>
 ````
 
-## Package Managers
+# Package Managers
 **gia.ui** is available on `npm`, `bower`. The package includes all of the source `Stylus` and `CoffeeScript` files, as well as compiled `CSS` and `JavaScript`, in uncompressed and compressed flavors.
 
 - `npm`:
@@ -69,7 +67,7 @@ npm install gia.ui
 bower install gia.ui
 ```
 
-### Package Contents
+## Package Contents
 Here's what comes in the package.
 - **dist/**: Compiled `CSS` and `JavaScript` files.
 - **docs/**: Documentation files.
@@ -79,5 +77,5 @@ Here's what comes in the package.
     - **keywords.styl**: Class name, String variable mapping file.
     - **settings.styl**: Main Settings file.
 
-## Other Integrations
+# Other Integrations
 The **gia.ui** community has helped us integrate the framework into `Rails`, `WordPress`, `Django`, and more. Head to my resources page to find even more ways to use **gia.ui**.
