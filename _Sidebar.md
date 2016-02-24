@@ -1,2 +1,2 @@
 - Getting Started
-  - [Installation](installation.md)
+  - [Installation](Installation)
